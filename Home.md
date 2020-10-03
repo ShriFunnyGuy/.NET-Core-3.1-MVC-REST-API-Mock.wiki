@@ -159,3 +159,5 @@ Delete a single resource
 </table>
 REST-API Architecture
 
+![Architecture diagram](https://github.com/ShriFunnyGuy/.NET-Core-3.1-MVC-REST-API-Mock/blob/master/Architecture-1.jpg)
+
